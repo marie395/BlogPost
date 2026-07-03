@@ -1,0 +1,42 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  /*Semi-transparent with blur creates a frosted glass effect */
+  background: rgba(15, 17, 23, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+}
+
+/* Inner layout: logo left, button right */
+
+.navbar_inner {
+  height: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*The brand/logo on the left*/
+
+.navbar_brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+}
+/*The pen icon next to the logo*/
+.navbar_brand svg {
+  color: var(--accent);
+  font-size: 22px;
+}
+
+.navbar_brand strong {
+  color: var(--accent);
+}

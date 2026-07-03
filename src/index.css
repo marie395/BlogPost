@@ -1,0 +1,84 @@
+/* resetting the whole page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* background */
+:root {
+  --bg: #0f1117;
+  --bg-surface: #1a1d27;
+  --bg-card: #1e2130;
+  --bg-elevated: #252840;
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.88);
+  --border-hover: rgba(0, 168, 150, 0.35);
+
+  /* Text */
+  --text: #f0f2f8;
+  --text-sec: rgba(240, 242, 248, 0.6);
+  --text-muted: rgba(240, 242, 248, 0.35);
+
+  /*Accent Colors */
+  --accent: #00a896;
+  --accent-hover: #00c4b0;
+  --acent-glow: rgba(0, 168, 150, 0.18);
+  --gold: #f6c244;
+  --danger: #e05252;
+  --success: #4caf50;
+
+  /* Fonts */
+  --font: "Segeo UI", system-ui, -apple-system, sans-serif;
+
+  /*Sizing*/
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 0 24px rgba(0, 0, 0, 0.2);
+  --transition: all 0.18s ease;
+  --transaition: all 0.18s ease;
+
+  /* Layout */
+  --max-width: 1180px;
+}
+
+/* Basic Elements */
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+#root {
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: var(--transaition);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+}
+h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+p {
+  color: var(--text-sec);
+}

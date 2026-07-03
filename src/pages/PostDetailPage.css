@@ -1,0 +1,163 @@
+/* Content is narrower on detail page for readability */
+.detail-container {
+max-width: 760px;
+margin: 0 auto;
+padding: 0 24px;
+}
+/* Back button */
+.detail-back {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+font-size: 13px;
+font-weight: 600;
+color: var(--text-muted);
+margin: 32px 0 28px;
+transition: var(--transition);
+}
+.detail-back:hover { color: var(--accent); }
+.detail-header { margin-bottom: 8px; }
+.detail-title {
+margin: 16px 0;
+font-size: clamp(1.8rem, 4vw, 2.5rem);
+line-height: 1.15;
+}
+.detail-excerpt {
+font-size: 18px;
+color: var(--text-sec);
+line-height: 1.7;
+font-style: italic;
+margin-bottom: 24px;
+}
+.detail-meta {
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 16px;
+}
+.detail-author {
+display: flex;
+align-items: center;
+gap: 14px;
+}
+.author-avatar-lg {
+width: 46px;
+height: 46px;
+border-radius: 50%;
+background: linear-gradient(135deg, var(--accent), #1A2E5A);
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 14px;
+font-weight: 800;
+color: #fff;
+}
+.detail-author-name {
+font-size: 15px;
+font-weight: 700;
+color: var(--text);
+}
+.detail-author-date {
+font-size: 12px;
+color: var(--text-muted);
+margin-top: 2px;
+}
+.detail-stats {
+display: flex;
+gap: 16px;
+font-size: 13px;
+color: var(--text-muted);
+}
+.detail-stats span {
+display: flex;
+align-items: center;
+gap: 5px;
+}
+.detail-divider {
+border: none;
+border-top: 1px solid var(--border);
+margin: 32px 0;
+}
+.detail-body {
+font-size: 17px;
+line-height: 1.85;
+color: var(--text-sec);
+}
+.detail-body p {
+margin-bottom: 24px;
+color: var(--text-sec);
+}
+.detail-tags {
+display: flex;
+align-items: center;
+gap: 8px;
+flex-wrap: wrap;
+color: var(--text-muted);
+}
+.detail-tag {
+background: var(--bg-elevated);
+border: 1px solid var(--border);
+color: var(--text-sec);
+padding: 4px 12px;
+border-radius: 20px;
+font-size: 12px;
+font-weight: 600;
+}
+.detail-actions {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 12px;
+padding-bottom: 60px;
+}
+.detail-actions-right {
+display: flex;
+gap: 10px;
+}
+/* Delete Confirmation Overlay */
+.delete-dialog {
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.7);
+display: flex;
+align-items: center;
+justify-content: center;
+z-index: 200;
+backdrop-filter: blur(4px);
+animation: fadeIn 0.15s ease;
+}
+@keyframes fadeIn {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+.delete-dialog__box {
+background: var(--bg-card);
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 36px;
+max-width: 420px;
+width: 90%;
+text-align: center;
+animation: slideUp 0.2s ease;
+}
+@keyframes slideUp {
+from { transform: translateY(20px); opacity: 0; }
+to { transform: translateY(0); opacity: 1; }
+}
+.delete-dialog__box h3 {
+font-size: 20px;
+margin-bottom: 12px;
+}
+.delete-dialog__box p {
+color: var(--text-sec);
+font-size: 15px;
+line-height: 1.6;
+margin-bottom: 28px;
+}
+.delete-dialog__actions {
+display: flex;
+gap: 12px;
+justify-content: center;
+}

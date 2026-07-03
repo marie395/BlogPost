@@ -1,0 +1,67 @@
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/*-- Hero Section------------------------------------- */
+.hero {
+  padding: 80px 0 60px;
+  max-width: 640px;
+}
+.hero_eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+.hero_title {
+  margin-bottom: 20px;
+}
+.hero_accent {
+  color: var(--accent);
+}
+.hero_subtitle {
+  color: var(--text-sec);
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  max-width: 520px;
+}
+.hero_cta {
+  padding: 14px 28px;
+  font-size: 15px;
+}
+/* Post Count label */
+.posts-count {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+/* Post Grid: 3 columns on wide screens
+auto-fill: fit as many columns as possible
+minmax(320px, 1fr): each column min 320px, max 1fr */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  padding-bottom: 80px;
+}
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--text-muted);
+}
+.empty-state h3 {
+  color: var(--text-sec);
+  margin-bottom: 8px;
+}
+/* Responsive: 1 column on mobile */
+@media (max-width: 768px) {
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+}
